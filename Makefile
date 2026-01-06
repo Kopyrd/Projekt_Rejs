@@ -1,4 +1,4 @@
-// Makefile projektu "TEMAT 1: REJS
+# Makefile projektu TEMAT 1: REJS
 
 
 # Kompilator i flagi
