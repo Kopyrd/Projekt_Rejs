@@ -658,3 +658,8 @@ Wersja z ThreadSanitizer:
 make tests-tsan
 ./test_suite
 ```
+
+### 7 Github Repository  
+
+Repozytorium projektu znajduje się pod adresem:  
+https://github.com/Kopyrd/Projekt_Rejs.git
